@@ -1,0 +1,1 @@
+import{y as s}from"./main-CGTCcQl1.js";import{u as e}from"./wh2-BcD2A-pW.js";import{a as n}from"./EquipmentView-C6a5UcnA.js";function u(){const o=e(),t=()=>o.crm.setShowAddEquipmentModal?.(!1);return s.jsx(n,{wh:o,eq:null,onClose:t})}export{u as default};

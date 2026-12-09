@@ -1,0 +1,1 @@
+import{I as t,y as r}from"./main-CGTCcQl1.js";import{N as e}from"./NewDealForm-D8vLhWcO.js";/* empty css                 */import"./dealsHooks-Doq-3L29.js";import"./dealsLib-CVYKGSIi.js";import"./dealOps-CCbdEU2i.js";function n(){const{setShowQuickLead:o}=t();return r.jsx(e,{compact:!0,onClose:()=>o?.(!1)})}export{n as default};

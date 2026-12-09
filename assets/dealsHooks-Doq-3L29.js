@@ -1,0 +1,1 @@
+import{bk as a,x as t,U as r}from"./main-CGTCcQl1.js";import{N as u}from"./dealsLib-CVYKGSIi.js";function p(e,s){return t.useMemo(()=>r({invoices:e||[],transactions:s||[]}),[e,s])}function M(){const{all:e}=a(),s=t.useMemo(()=>u(e),[e]),o=t.useMemo(()=>new Map(s.map(n=>[n.key,n])),[s]);return{settings:e,stages:s,stageMap:o}}export{p as a,M as u};

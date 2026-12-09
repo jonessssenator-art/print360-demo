@@ -1,0 +1,1 @@
+import{I as f,x as l}from"./main-CGTCcQl1.js";function n(){const{setShowPdfPreview:t,setPdfInvoiceData:a,selectedDeal:r,activeDeal:e,openDealCard:s}=f();return l.useEffect(()=>{t?.(!1),a?.(null),!r&&e&&s?.(e)},[]),null}export{n as default};

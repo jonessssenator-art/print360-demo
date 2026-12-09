@@ -1,0 +1,1 @@
+import{I as s,x as l}from"./main-CGTCcQl1.js";function i(){const{setShowClientInvoicesModal:t,selectedDeal:a,activeDeal:e,openDealCard:o}=s();return l.useEffect(()=>{t?.(!1),!a&&e&&o?.(e)},[]),null}export{i as default};

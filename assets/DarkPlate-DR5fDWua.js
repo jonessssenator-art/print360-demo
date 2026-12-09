@@ -1,0 +1,1 @@
+import{y as r}from"./main-CGTCcQl1.js";import{G as s}from"./GlassPanel-Bz-yQFjT.js";function l({className:a,...o}){return r.jsx(s,{...o,className:["p-plate",a].filter(Boolean).join(" ")})}export{l as D};
