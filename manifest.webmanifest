@@ -1,8 +1,8 @@
 {
   "id": "/print360-demo/",
-  "name": "Print 360",
-  "short_name": "Print 360",
-  "description": "Print 360 — CRM для типографий: заявки, сделки, дизайн, производство, деньги",
+  "name": "Esalla CRM",
+  "short_name": "Esalla",
+  "description": "CRM студии дизайна и печати Esalla",
   "start_url": "/print360-demo/",
   "scope": "/print360-demo/",
   "display": "standalone",
@@ -11,30 +11,30 @@
     "minimal-ui"
   ],
   "orientation": "portrait",
-  "background_color": "#E5ECEB",
-  "theme_color": "#3E5754",
+  "background_color": "#F8E7D8",
+  "theme_color": "#981E1C",
   "lang": "ru",
   "icons": [
     {
-      "src": "/print360-demo/print360-icon.svg",
+      "src": "/print360-demo/brand/esalla-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/print360-demo/print360-icon-180.png",
+      "src": "/print360-demo/brand/esalla-icon-180.png",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/print360-demo/print360-icon-512.png",
+      "src": "/print360-demo/brand/esalla-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/print360-demo/print360-icon-512.png",
+      "src": "/print360-demo/brand/esalla-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"

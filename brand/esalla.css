@@ -1,0 +1,82 @@
+/* Esalla identity, extracted from Esalla LOGO.pdf. Scoped visual adaptation of Print360. */
+:root, [data-theme] {
+  --p-accent: #981E1C; --p-accent-hover: #7E1817; --p-on-accent: #FFF9F3;
+  --p-accent-ink: #981E1C; --p-accent-ink-dark: #F3C7B5;
+  --p-accent-soft: #F4DDD3; --p-accent-glow: rgba(152,30,28,.19);
+  --p-accent-graphic: #981E1C; --p-accent-rgb: 152,30,28; --p-focus: #981E1C;
+  --p-nav-bg: #4B2525; --p-nav-rim: rgba(248,231,216,.16);
+  --p-nav-ink: #FFF4E8; --p-nav-muted: #D8B9AC; --p-nav-hover: rgba(248,231,216,.09);
+  --p-nav-active-bg: #F8E7D8; --p-nav-active-ink: #7E1817; --p-nav-active-rim: #F8E7D8;
+  --p-nav-shadow: 0 24px 60px -24px rgba(66,27,25,.35);
+  --p-glow-lime: linear-gradient(140deg,#741D20,#A23632);
+  --p-rim-lime: #BC6E60; --p-edge-lime: #F8DED0; --p-shine-lime: rgba(152,30,28,.14);
+  --p-rimsoft-lime: rgba(215,156,132,.35); --p-edgesoft-lime: rgba(248,231,216,.2);
+  --p-glow-ember: linear-gradient(140deg,#63372C,#9A6044);
+  --p-rim-ember: #C78C6C; --p-edge-ember: #F4D6BA; --p-shine-ember: rgba(154,96,68,.14);
+  --p-rimsoft-ember: rgba(199,140,108,.35); --p-edgesoft-ember: rgba(244,214,186,.2);
+  --p-glow-sky: linear-gradient(140deg,#39473E,#606D57);
+  --p-rim-sky: #8C9B7F; --p-edge-sky: #E5E8D6; --p-shine-sky: rgba(71,86,67,.12);
+  --p-rimsoft-sky: rgba(140,155,127,.3); --p-edgesoft-sky: rgba(229,232,214,.2);
+  --p-glow-violet: linear-gradient(140deg,#502F3D,#805162);
+  --p-rim-violet: #B38090; --p-edge-violet: #F2DCE2; --p-shine-violet: rgba(128,81,98,.14);
+  --p-rimsoft-violet: rgba(179,128,144,.3); --p-edgesoft-violet: rgba(242,220,226,.2);
+  --p-up: #C5E7BA; --p-down: #FFD0BF;
+  --p-btn-primary-shadow: 0 4px 12px -6px rgba(152,30,28,.24);
+  --p-btn-primary-shadow-hover: 0 6px 16px -6px rgba(152,30,28,.32);
+}
+:root, [data-theme=light] {
+  color-scheme: light;
+  --p-scene: #F8EDE3; --p-page: #F8EDE3; --p-canvas: #F8EDE3;
+  --p-blob-1: transparent; --p-blob-2: transparent; --p-blob-3: transparent;
+  --p-panel: #FFFCF8; --p-panel-rim-a: rgba(91,49,38,.08); --p-panel-rim-b: rgba(91,49,38,.05);
+  --p-panel-shadow: 0 2px 3px rgba(75,37,37,.025),0 12px 28px -22px rgba(75,37,37,.22);
+  --p-surface: #FFFCF8; --p-sub: #F6EDE5; --p-sub-hover: #EFE0D4;
+  --p-field: #F5E9DF; --p-field-hover: #EEDFD3; --p-field-rim: transparent;
+  --p-chrome: #FFFCF8; --p-chrome-rim: rgba(91,49,38,.08); --p-solid: #FFFCF8;
+  --p-solid-rim: rgba(91,49,38,.08); --p-ink: #352624; --p-ink-2: #624D46;
+  --p-muted: #796057; --p-faint: #9B8074; --p-line: #EBDDD2; --p-line-strong: #CCB6A8;
+  --p-track: #EEDFD4; --p-handle-bg: #4B2525;
+  --p-seg-bg: #FFFCF8; --p-seg-rim: rgba(91,49,38,.08); --p-seg-ink: #72564B;
+  --p-seg-on: #63332E; --p-seg-on-ink: #FFF7EF; --p-seg-on-hover: #7A4038;
+  --p-btn2-hover: #F6EDE5; --p-ava-ring: #FFFCF8;
+  --p-plate: #4B2525; --p-plate-deep: #331A1A; --p-on-plate: #FFF4E8; --p-on-plate-muted: #D8B9AC;
+  --p-ok: #35613F; --p-ok-soft: #EAF0E3; --p-warn: #875109; --p-warn-soft: #F8EACF;
+  --p-info: #376779; --p-info-soft: #E6EFF0; --p-violet: #805162; --p-violet-soft: #F1E5EA;
+  --p-deep: #72564B; --p-deep-soft: #F5E9DF; --p-toggle-off: #E8D7CA; --p-toggle-off-rim: #CCB6A8;
+  --p-chart-1: #981E1C; --p-chart-2: #657652; --p-chart-3: #805162; --p-chart-4: #AD693E;
+  --p-chart-5: #427477; --p-chart-6: #9A791E; --p-chart-7: #B75E75; --p-chart-8: #7E6C60;
+}
+[data-theme=aurora], [data-theme=classic] {
+  --p-scene: #261E1D; --p-page: #261E1D; --p-canvas: #302523;
+  --p-panel: #382B28; --p-surface: #382B28; --p-sub: #42322E; --p-sub-hover: #503B34;
+  --p-field: #302523; --p-field-hover: #49352F; --p-chrome: #382B28; --p-solid: #382B28;
+  --p-ink: #FFF2E6; --p-ink-2: #E3CABA; --p-muted: #C6AB9E; --p-faint: #B3988A;
+  --p-line: #574139; --p-line-strong: #866457; --p-track: #574139;
+  --p-accent: #EDB5A2; --p-accent-hover: #F7CABA; --p-on-accent: #4C1D1D;
+  --p-accent-ink: #F0BDAA; --p-accent-soft: #55322D; --p-accent-graphic: #EDB5A2;
+  --p-focus: #EDB5A2; --p-accent-rgb: 237,181,162;
+  --p-seg-bg: #382B28; --p-seg-ink: #E3CABA; --p-seg-on: #EDB5A2; --p-seg-on-ink: #4C1D1D;
+  --p-plate: #4B2525; --p-plate-deep: #331A1A; --p-on-plate: #FFF4E8; --p-on-plate-muted: #D8B9AC;
+  --p-blob-1: transparent; --p-blob-2: transparent; --p-blob-3: transparent;
+}
+.esalla-logo { overflow: visible; }
+.p-navmark__p .esalla-logo--mark { height: 23px !important; width: 28px !important; }
+.p-nav__brand .esalla-logo { height: 32px !important; width: 136px !important; }
+.p-auth__art { background: #F8E7D8; color: #981E1C; --p-ink: #981E1C; --p-muted: #79564B; }
+.p-auth__art-brand { position: relative; z-index: 1; }
+.p-auth__art-brand .esalla-logo { height: 46px !important; width: 196px !important; }
+.p-auth__pitch { position: relative; z-index: 1; }
+.p-auth__pitch p { color: #79564B; }
+.p-auth__blob { display: none; }
+.p-auth__art::before { content: ''; position: absolute; width: min(80%,580px); aspect-ratio: 996/822; left: 10%; top: 33%; background: #981E1C; opacity: .055; mask: url('./esalla-mark.svg') center/contain no-repeat; -webkit-mask: url('./esalla-mark.svg') center/contain no-repeat; pointer-events: none; }
+.p-auth__mobile-brand .p-auth__brand { color: var(--p-accent-ink); }
+::selection { background: #EAC8BA; color: #4B2525; }
+input, textarea { caret-color: var(--p-accent-ink); }
+:root, [data-theme] {
+  --p-plate-bg: linear-gradient(145deg,#63332E,#3D2222);
+  --p-plate-rim-a: rgba(248,231,216,.18); --p-plate-rim-b: rgba(248,231,216,.04);
+  --p-plate-shadow: 0 16px 32px -24px rgba(66,27,25,.35);
+}
+.p-plate { --p-accent: #F1C4B0; --p-accent-ink: #F1C4B0; --p-on-accent: #4B2525; --p-accent-glow: rgba(241,196,176,.15); }
+.p-nav__item[data-active] .p-nav__badge[data-tone] { background: #EAC8BA; color: #7E1817; }
+.p-nav__user em { color: #F3C7B5; }
