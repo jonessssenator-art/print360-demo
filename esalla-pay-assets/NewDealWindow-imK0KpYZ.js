@@ -1,0 +1,1 @@
+import{I as r,y as t}from"./main-CGTCcQl1.js";import{N as e}from"./NewDealForm-D8vLhWcO.js";/* empty css                 */import"./dealsHooks-Doq-3L29.js";import"./dealsLib-CVYKGSIi.js";import"./dealOps-CCbdEU2i.js";function l(){const{setShowAddDeal:o}=r();return t.jsx(e,{onClose:()=>o?.(!1)})}export{l as default};
