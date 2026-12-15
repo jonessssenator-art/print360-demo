@@ -1,0 +1,16 @@
+/* Native, draggable scrollbars for all overflowing CRM regions. */
+html, body, * { scrollbar-width: auto !important; }
+::-webkit-scrollbar { display: block !important; width: 10px !important; height: 10px !important; }
+::-webkit-scrollbar-track { background: color-mix(in srgb, var(--p-muted, #796057) 8%, transparent); border-radius: 10px; }
+::-webkit-scrollbar-thumb { background: color-mix(in srgb, var(--p-muted, #796057) 80%, transparent); border: 2px solid transparent; background-clip: padding-box; border-radius: 10px; min-height: 32px; }
+::-webkit-scrollbar-thumb:hover { background-color: var(--p-accent-ink, #981E1C); }
+::-webkit-scrollbar-corner { background: transparent; }
+/* A vertical lane must pass sideways gestures to its parent board. */
+.p-kit-col-list { overscroll-behavior-x: auto; overscroll-behavior-y: contain; }
+/* Keep the last cards and the scrollbar fully visible at the edges. */
+.p-kit-board, .p-kit-col-list { mask-image: none; -webkit-mask-image: none; }
+/* A wide table or tab strip should not trap vertical page scrolling. */
+.p-kit-table-wrap, .p-kit-tabs, .p-kit-pp-quick { overscroll-behavior-y: auto; }
+/* Hidden-scrollbar lanes used overlapping negative margins. Keep visible rails
+   inside their own column so adjacent lanes cannot intercept thumb dragging. */
+.p-kit-col-list { margin-left: 0; margin-right: 0; padding-left: 12px; padding-right: 12px; }
