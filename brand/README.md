@@ -7,3 +7,5 @@ The symbol and wordmark are original vector paths extracted from the supplied Es
 esalla.css is loaded after the existing UI stylesheet and adapts theme tokens, navigation, login and dashboard surfaces. Status colors and application data remain independent of brand colors. The mobile desktop-only gate is inherited from the original application.
 
 This repository contains compiled output, not the React source. main-esalla.js adapts the compiled logo components and display labels; the former main entry re-exports its API for existing lazy chunks. Future builds from upstream source must port these small component changes, include brand assets and load esalla.css last. Do not overwrite the adaptation with an unbranded build.
+
+The active bundle lives in esalla-assets/ to isolate the complete module graph from cached pre-branding modules. The original assets/ paths remain for compatibility with already open clients.
