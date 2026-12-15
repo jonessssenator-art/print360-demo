@@ -80,3 +80,11 @@ input, textarea { caret-color: var(--p-accent-ink); }
 .p-plate { --p-accent: #F1C4B0; --p-accent-ink: #F1C4B0; --p-on-accent: #4B2525; --p-accent-glow: rgba(241,196,176,.15); }
 .p-nav__item[data-active] .p-nav__badge[data-tone] { background: #EAC8BA; color: #7E1817; }
 .p-nav__user em { color: #F3C7B5; }
+[data-theme=aurora], [data-theme=classic] {
+  --p-ok: #B7DCAA; --p-ok-soft: #324635;
+  --p-warn: #F1CC91; --p-warn-soft: #51412B;
+  --p-info: #B0D5DF; --p-info-soft: #2C4247;
+  --p-violet: #DDB5C8; --p-violet-soft: #4B3440;
+  --p-deep: #D4BAAB; --p-deep-soft: #48362F;
+  --p-toggle-off: #574139; --p-toggle-off-rim: #866457;
+}
