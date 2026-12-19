@@ -1,0 +1,11 @@
+.p-navx { --nav-w: 204px; }
+.p-navx .p-nav { padding-inline: 9px; }
+.p-navx .p-nav__brand.is-wordmark { padding-inline: 8px 0; }
+.p-navx .p-nav__brand .esalla-logo { width: 126px !important; height: 30px !important; }
+.p-navx .p-nav__item, .p-navx .p-nav__pin { gap: 8px; padding-inline: 9px; }
+.p-navx .p-nav__me { display:grid; grid-template-columns: minmax(0,1fr) auto auto; gap: 2px; padding: 8px; }
+.p-navx .p-nav__me .ui-ava { display:none; }
+.p-navx .p-nav__me-txt>b { white-space: normal; line-height:1.2; }
+.p-navx .p-nav__me-txt>span { font-size:11px; }
+.p-navx .p-nav__pin { font-size: 12px; }
+.p-navx .p-nav__demo, .p-navx .p-demo-trigger, .p-navx .p-nav__pin[aria-checked=true]>svg { color:var(--p-nav-ink); }
