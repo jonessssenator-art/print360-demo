@@ -1,0 +1,29 @@
+.pay-summary{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:8px 0;align-items:center;padding:16px 20px;background:var(--p-solid);border-radius:18px;color:var(--p-ink);font-variant-numeric:tabular-nums}
+.pay-summary>div{display:grid;gap:3px;font-size:13px;font-weight:650;color:var(--p-muted)}
+.pay-summary>div+div{padding-left:22px;border-left:1px solid var(--p-line)}
+.pay-summary strong{font-size:clamp(20px,1.8vw,27px);color:var(--p-ink);letter-spacing:-.03em}
+.pay-summary .pay-left strong{color:var(--p-accent-ink)}
+.pay-summary small{grid-column:1/-1;color:var(--p-muted);font-size:12px}
+.pay-summary:has(details[open]) .pay-more{grid-column:1/-1}
+.pay-more summary,.pay-breakdown summary{font-weight:700;font-size:13px;cursor:pointer;color:var(--p-ink-2);padding:8px}
+.pay-more>div{display:flex;align-items:center;gap:18px;font-size:13px;padding:4px 8px}
+.pay-more button{font:inherit;color:var(--p-ink);border:0;background:var(--p-sub);border-radius:10px;padding:7px 12px;cursor:pointer}
+.pay-more button[aria-pressed=true]{background:var(--p-accent);color:white}
+.sal .pay-simple{grid-template-columns:minmax(0,1fr)}
+.pay-simple :is(.sal-cols,.sal-row,.sal-total){grid-template-columns:minmax(0,1fr) repeat(2,minmax(102px,16%)) var(--sal-stub)}
+.pay-simple .sal-cols>:is(:nth-child(3),:nth-child(4)),.pay-simple .sal-cell:is(.is-bonus,.is-deduct),.pay-simple .sal-share,.pay-simple .sal-group__head>:nth-child(n+4){display:none}
+.pay-simple .sal-group__rows{gap:0;filter:none;background:var(--p-solid);border-radius:16px;overflow:hidden}
+.pay-simple .sal-row{mask:none;-webkit-mask:none;box-shadow:none;border-radius:0;height:56px}
+.pay-simple .sal-row+.sal-row{border-top:1px solid var(--p-line)}
+.pay-simple .sal-row:hover{transform:none;background:var(--p-sub)}
+.pay-simple .sal-stub{border:none}
+.pay-simple .sal-row__names>span:not(:has(.sal-row__warn,.sal-row__soft)){display:none}
+.pay-simple .sal-stub__sum:has(+.sal-stub__pay)>span{display:none}
+.pay-simple .sal-group__head{height:25px}
+.pay-simple .sal-cols{margin-top:5px}
+.pay-simple .sal-bar{height:44px}
+
+.pay-simple .sal-cols .sal-cols__due{text-align:right;padding:0 127px 0 0}
+.pay-simple .sal-row:has(.sal-total__ic) .sal-row__names>span{display:block}
+.pay-simple .sal-stub__sum:not(.is-muted):not(.is-over)>span:has(+b){font-size:11px}
+.pay-summary .pay-more[open] summary{text-align:right}
