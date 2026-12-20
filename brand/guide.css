@@ -4,16 +4,23 @@
 .ui-modal__title .eg-start{margin-left:10px}
 .ui-modal__title .eg-start span,.dlv-w-tools .eg-start span{display:none}
 @container p-head (max-width:1320px){.eg-start{width:36px;padding:0}.eg-start span{display:none}}
-.eg-layer{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;overflow:hidden;z-index:2147483646;color:var(--p-ink);font:500 15px/1.5 var(--p-font)}
-.eg-outline{position:absolute;box-sizing:border-box;border-radius:14px;border:2px solid var(--p-accent);box-shadow:0 0 0 3px var(--p-solid),0 0 0 300vmax #25100f38;pointer-events:none}
-.eg-outline span{position:absolute;top:-7px;right:-5px;width:22px;height:22px;display:grid;place-items:center;background:var(--p-accent);color:white;border-radius:50%;font-weight:800;font-size:12px;box-shadow:0 0 0 2px var(--p-solid)}
-.eg-card{position:absolute;width:min(330px,calc(100vw - 24px));padding:20px;box-sizing:border-box;background:var(--p-solid);box-shadow:0 12px 48px #30161435;border-radius:19px}
-.eg-card small{font-weight:800;color:var(--p-accent-ink)}
-.eg-card h3{margin:8px 0 6px;font-size:20px;line-height:1.24;letter-spacing:-.03em}
-.eg-card p{margin:0;color:var(--p-ink-2);font-size:15px}
-.eg-card footer{display:flex;align-items:center;justify-content:space-between;margin-top:18px}
-.eg-card button{border:0;cursor:pointer;background:transparent;color:inherit;font:700 14px var(--p-font);padding:9px 10px;border-radius:18px}
-.eg-card .eg-next{background:var(--p-accent);color:white;margin-left:auto;padding-inline:16px}
-.eg-card .eg-close{position:absolute;right:10px;top:8px;font-size:22px;font-weight:500;line-height:1}
-.eg-card button:focus-visible,.eg-start:focus-visible{outline:2px solid var(--p-accent);outline-offset:3px}
-@media print{.eg-start,.eg-layer{display:none!important}}
+.eg-start[aria-pressed=true]{color:#1d7716;background:#e8f4e4;width:36px;padding:0}
+.eg-start[aria-pressed=true] span,.eg-tools.compact span{display:none}
+.eg-tools{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;color:#207216;font:600 12px var(--p-font);vertical-align:middle;flex:none}
+.eg-tools.float{position:fixed;bottom:14px;right:18px;z-index:99}
+.ui-modal__title .eg-tools{margin-left:10px}
+.eg-tools button,.eg-card button{cursor:pointer;border:none;font:650 13px var(--p-font);padding:9px 12px;border-radius:10px;background:#f5f7fa;color:#12213c}
+.eg-tools button,.eg-card .eg-next{background:#1b7912;color:white;margin-left:auto}
+.eg-layer{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:transparent;overflow:hidden;z-index:2147483646;color:#12213c;font:500 14px/1.45 var(--p-font);pointer-events:none}
+.eg-layer::backdrop{background:transparent;pointer-events:none}
+.eg-outline{position:absolute;box-sizing:border-box;border-radius:12px;border:2px solid #207918;box-shadow:0 0 0 4px #20791822}
+.eg-dot{position:absolute;transform:translate(-50%,-50%);pointer-events:auto;cursor:pointer;background:#1b7912;color:white;font:700 11px var(--p-font);width:24px;height:24px;border:2px solid white;padding:0;box-sizing:border-box;border-radius:50%;box-shadow:0 2px 12px #20304828}
+.eg-dot[aria-pressed=true],.eg-dot:hover{background:#0d2458;z-index:1}
+.eg-card{position:absolute;z-index:2;pointer-events:auto;width:min(320px,calc(100vw - 20px));max-height:calc(100vh - 20px);overflow:auto;padding:15px 16px 12px;box-sizing:border-box;background:white;border:1px solid #e1e6ed;box-shadow:0 14px 44px #16254430;border-radius:14px}
+.eg-card small{font-weight:700;color:#1b7313}
+.eg-card h3{margin:6px 0 5px;font-size:16px;line-height:1.3}
+.eg-card p{margin:0;color:#41516d;font-size:14px}
+.eg-card footer{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.eg-card .eg-close{position:absolute;right:6px;top:6px;font-size:20px;line-height:1;background:transparent;color:#586987}
+.eg-layer button:focus-visible,.eg-start:focus-visible,.eg-tools button:focus-visible{outline:2px solid #1b7313;outline-offset:2px}
+@media print{.eg-start,.eg-layer,.eg-tools{display:none!important}}
