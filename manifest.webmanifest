@@ -1,10 +1,10 @@
 {
-  "id": "/print360-demo/",
+  "id": "/",
   "name": "Esalla CRM",
   "short_name": "Esalla",
   "description": "CRM студии дизайна и печати Esalla",
-  "start_url": "/print360-demo/",
-  "scope": "/print360-demo/",
+  "start_url": "/",
+  "scope": "/",
   "display": "standalone",
   "display_override": [
     "standalone",
@@ -16,25 +16,25 @@
   "lang": "ru",
   "icons": [
     {
-      "src": "/print360-demo/brand/esalla-icon.svg",
+      "src": "/brand/esalla-icon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
       "purpose": "any"
     },
     {
-      "src": "/print360-demo/brand/esalla-icon-180.png",
+      "src": "/brand/esalla-icon-180.png",
       "sizes": "180x180",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/print360-demo/brand/esalla-icon-512.png",
+      "src": "/brand/esalla-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/print360-demo/brand/esalla-icon-512.png",
+      "src": "/brand/esalla-icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "maskable"
